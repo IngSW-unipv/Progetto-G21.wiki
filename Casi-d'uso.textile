@@ -36,8 +36,7 @@ Scenari alternativi:
 ## Il tavolo chiama il cameriere e chiede di modificare la comanda. 
 ## Il cameriere interagisce con il software e notifica la richiesta al cuoco.
 ## Il cuoco comunica al cameriere lo stato dei piatti cancellati dalla comanda.
-## Se il piatto non è in fase di preparazione il cameriere comunica al tavolo l'effettuata modifica, altrimenti offre la possibilità di scegliere tra 
- mantenere l'ordinazione originaria ed il modificarla lasciando addebitati i piatti precedentemente ordinati. 
+## Se il piatto non è in fase di preparazione il cameriere comunica al tavolo l'effettuata modifica, altrimenti offre la possibilità di scegliere tra mantenere l'ordinazione originaria ed il modificarla lasciando addebitati i piatti precedentemente ordinati. 
 ## Il cameriere comunica aggiorna la comanda in base alla scelta del tavolo.
 
 **UC2: Gestione delle prenotazioni**
