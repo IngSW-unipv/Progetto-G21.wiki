@@ -28,6 +28,14 @@ Scenario principale di successo:
 # Il conto viene chiuso e l'importo è comunicato al Fisco, lo scontrino fiscale viene stampato.
 
 **UC2: Gestione delle prenotazioni**
+Portata: Applicazione gestionale di un ristorante
+Livello: Obiettivo utente
+Attore primario: Cassiere
+Stakeholders e interessi:
+* Cassiere: Vuole chiudere correttamente ciascun conto.
+* Capo: Vuole massimizzare i profitti dato il numero di coperti.
+* Clienti: Vogliono prenotare un tavolo adatto al gruppo di cui fanno parte.
+ Un cliente contatta il locale per prenotare il tavolo. Il cassiere accede al software e verifica la disponibilità del locale in base all'orario scelto e alla tipologia di tavolo da riservare, infine comunica l'esito al cliente.  
 
-
-
+**UC3: Gestione dell'accesso al locale**
+I clienti si recano alla cassa. Il cassiere verifica l'eventuale prenotazione. Se questa è presente i clienti sono accompagnati al tavolo, altrimenti il cassiere verifica la disponibilità in base ai tavoli momentaneamente liberi e alle prenotazioni precedentemente accordate. Il cassiere comunica ai clienti l'esito della ricerca. 
