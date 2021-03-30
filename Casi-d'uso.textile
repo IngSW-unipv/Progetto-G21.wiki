@@ -1,12 +1,14 @@
-**Caso d'uso I: Caso Principale: Gestione Ordinazione al tavolo**
+**Caso d'uso I: Gestione ordinazione al tavolo**
 
-Attore Principale: Cameriere, Cuoco.
-Attori Secondari: Tavolo, Capo, Fisco
-Cameriere: Vuole comunicare facilmente alla cucina le ordinazioni effettuate dai vari tavoli.
-Cuoco: Vuole ricevere in maniera chiara e ordinata la lista di ordini dei vari tavoli e poter comunicare quando questi sono pronti.
-Tavolo: Vuole ricevere i giusti piatti.
-Capo: Vuole tener traccia in maniera chiara dei vari conti e verificare che essi vengano chiusi adeguatamente.
-Fisco: Vuole ricevere notifica dei vari conti chiusi per poter applicare le giuste imposte.
+Portata: Applicazione gestionale di un ristorante
+Livello: Obiettivo utente 
+Attore primario: Cameriere, Cuoco.
+Stakeholders e interessi:
+* Cameriere: Vuole comunicare facilmente alla cucina le ordinazioni effettuate dai tavoli.
+* Cuoco: Vuole ricevere in maniera chiara la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
+* Tavolo: Vuole ricevere i piatti ordinati.
+* Capo: Vuole tener traccia in maniera chiara dei vari conti e verificare che essi vengano chiusi adeguatamente.
+* Fisco: Vuole ricevere notifica dei vari conti chiusi per provvedere ad una corretta tassazione.
 
 Scenario principale di successo:
 # Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare
