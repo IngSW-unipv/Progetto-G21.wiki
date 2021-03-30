@@ -1,11 +1,12 @@
 **Caso d'uso I: Caso Principale: Gestione Ordinazione al tavolo**
 
 Attore Principale: Cameriere, Cuoco.
-Attori Secondari: Tavolo, Capo
+Attori Secondari: Tavolo, Capo, Fisco
 Cameriere: Vuole comunicare facilmente alla cucina le ordinazioni effettuate dai vari tavoli.
 Cuoco: Vuole ricevere in maniera chiara e ordinata la lista di ordini dei vari tavoli e poter comunicare quando questi sono pronti.
 Tavolo: Vuole ricevere i giusti piatti.
 Capo: Vuole tener traccia in maniera chiara dei vari conti e verificare che essi vengano chiusi adeguatamente.
+Fisco: Vuole ricevere notifica dei vari conti chiusi per poter applicare le giuste imposte.
 
 
 
