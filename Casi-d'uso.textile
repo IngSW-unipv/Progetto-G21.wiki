@@ -8,5 +8,20 @@ Tavolo: Vuole ricevere i giusti piatti.
 Capo: Vuole tener traccia in maniera chiara dei vari conti e verificare che essi vengano chiusi adeguatamente.
 Fisco: Vuole ricevere notifica dei vari conti chiusi per poter applicare le giuste imposte.
 
+Scenario principale di successo:
+# Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare
+# Una volta che il cameriere è arrivato, il tavolo comunica al cameriere i piatti desiderati
+# Il cameriere, interagendo con il software, comunica la comanda al cuoco
+# Il cuoco prepara le pietanze ordinate nella comanda, proseguendo nella comanda mano a mano che i piatti sono pronti.
+# Quando i piatti sono pronti, lo comunica tramite software al cameriere
+# Il cameriere riceve la chiamata e si reca in cucina per prelevare i piatti pronti, e chiude la comanda
+# Il cameriere consegna i piatti al tavolo e attende
+# Una volta terminata la consumazione, il tavolo richiama il cameriere, per decidere se ordinare ancora o chiudere il conto
+## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8
+
+
+ 
+
+
 
 
