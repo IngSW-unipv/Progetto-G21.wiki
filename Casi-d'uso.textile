@@ -1,34 +1,33 @@
-**Caso d'uso I: Gestione ordinazione al tavolo**
+**UC1: Gestione dell'ordinazione al tavolo**
 
 Portata: Applicazione gestionale di un ristorante
-Livello: Obiettivo utente 
-Attore primario: Cameriere, Cuoco.
+Livello: Obiettivo utente
+Attore primario: Cameriere, Cuoco
 Stakeholders e interessi:
 * Cameriere: Vuole comunicare facilmente alla cucina le ordinazioni effettuate dai tavoli.
-* Cuoco: Vuole ricevere in maniera chiara la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
+* Cuoco: Vuole ricevere la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
+* Cassiere: Vuole chiudere correttamente ciascun conto.
 * Tavolo: Vuole ricevere i piatti ordinati.
-* Capo: Vuole tener traccia in maniera chiara dei vari conti e verificare che essi vengano chiusi adeguatamente.
-* Fisco: Vuole ricevere notifica dei vari conti chiusi per provvedere ad una corretta tassazione.
+* Capo: Vuole tener traccia in maniera chiara dei conti e verificare che essi vengano chiusi correttamente.
+* Fisco: Vuole ricevere notifica dei conti chiusi per provvedere ad una corretta tassazione.
 
 Scenario principale di successo:
-# Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare
-# Una volta che il cameriere è arrivato, il tavolo comunica al cameriere i piatti desiderati
-# Il cameriere, interagendo con il software, comunica la comanda al cuoco
-# Il cuoco prepara le pietanze ordinate nella comanda, proseguendo nella comanda mano a mano che i piatti sono pronti.
-# Quando i piatti sono pronti, lo comunica tramite software al cameriere
-# Il cameriere riceve la chiamata e si reca in cucina per prelevare i piatti pronti, e chiude la comanda
-# Il cameriere consegna i piatti al tavolo e attende
-# Una volta terminata la consumazione, il tavolo richiama il cameriere, per decidere se ordinare ancora o chiudere il conto
-## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8
-## Se il tavolo chiede di chiudere il conto, si passa al punto 9
-# Il tavolo si reca alla cassa e comunica il suo identificativo di tavolo
-# Il cameriere addetto alla cassa accede al conto relativo al tavolo e fornisce un preconto
-# Il tavolo paga il conto
-# Il conto viene chiuso e comunicato al Fisco mentre lo scontrino fiscale viene stampato
+# Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare.
+# All'arrivo del cameriere il tavolo comunica i piatti desiderati.
+# Il cameriere, interagendo con il software, comunica la comanda al cuoco.
+# Il cuoco prepara le pietanze ordinate, proseguendo nella comanda mano a mano che i piatti sono pronti.
+# Completata la comanda, lo notifica al cameriere tramite il software.
+# Il cameriere riceve la chiamata e si reca in cucina per prelevare i piatti.
+# Il cameriere consegna i piatti al tavolo, chiude l'ordine e lo notifica al software.
+# Terminata la consumazione, il tavolo richiama il cameriere dopo aver deciso se ordinare ancora o chiedere il conto:
+## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8.
+## Se il tavolo chiede il conto, si passa al punto 9.
+# Il tavolo si reca alla cassa e comunica il suo identificativo al cassiere.
+# Il cassiere accede al conto relativo al tavolo e fornisce un preconto.
+# Il tavolo paga il conto. 
+# Il conto viene chiuso e l'importo è comunicato al Fisco, lo scontrino fiscale viene stampato.
 
-
- 
-
+**UC2: Gestione delle prenotazioni**
 
 
 
