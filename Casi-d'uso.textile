@@ -18,6 +18,11 @@ Scenario principale di successo:
 # Il cameriere consegna i piatti al tavolo e attende
 # Una volta terminata la consumazione, il tavolo richiama il cameriere, per decidere se ordinare ancora o chiudere il conto
 ## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8
+## Se il tavolo chiede di chiudere il conto, si passa al punto 9
+# Il tavolo si reca alla cassa e comunica il suo identificativo di tavolo
+# Il cameriere addetto alla cassa accede al conto relativo al tavolo e fornisce un preconto
+# Il tavolo paga il conto
+# Il conto viene chiuso e comunicato al Fisco mentre lo scontrino fiscale viene stampato
 
 
  
