@@ -27,6 +27,20 @@ Scenario principale di successo:
 # Il tavolo paga il conto. 
 # Il conto viene chiuso e l'importo è comunicato al Fisco, lo scontrino fiscale viene stampato.
 
+Scenari alternativi: 
+# Il cuoco non può realizzare un piatto nella comanda. 
+## Il cuoco interagisce con il software e notifica il problema al cameriere.
+## Il cameriere comunica il problema al tavolo.
+## Il tavolo effettua una nuova ordinazione.   
+
+# Il tavolo sceglie di modificare la propria ordinazione.
+## Il tavolo chiama il cameriere e chiede di modificare la comanda. 
+## Il cameriere interagisce con il software e notifica la richiesta al cuoco.
+## Il cuoco comunica al cameriere lo stato dei piatti cancellati dalla comanda.
+## Se il piatto non è in fase di preparazione il cameriere comunica al tavolo l'effettuata modifica, altrimenti offre la possibilità di scegliere tra 
+ mantenere l'ordinazione originaria ed il modificarla lasciando addebitati i piatti precedentemente ordinati. 
+## Il cameriere comunica aggiorna la comanda in base alla scelta del tavolo.
+
 **UC2: Gestione delle prenotazioni**
 Portata: Applicazione gestionale di un ristorante
 Livello: Obiettivo utente
