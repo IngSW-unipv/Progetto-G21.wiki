@@ -38,6 +38,9 @@ Scenari alternativi:
 ## Il cuoco comunica al cameriere lo stato dei piatti cancellati dalla comanda.
 ## Se il piatto non è in fase di preparazione il cameriere comunica al tavolo l'effettuata modifica, altrimenti offre la possibilità di scegliere tra mantenere l'ordinazione originaria ed il modificarla lasciando addebitati i piatti precedentemente ordinati. 
 ## Il cameriere comunica aggiorna la comanda in base alla scelta del tavolo.
+# Il tavolo si alza prima del termine del servizio e lo comunica al cameriere.
+## Se ha già effettuato ordini, il cameriere verifica i relativi stati. Gli eventuali ordini in fase di preparazione sono addebitati sul conto preesistente.
+## Se non ha effettuato alcun ordine non viene addebitato nulla ed il conto viene chiuso.
 
 **UC2: Gestione delle prenotazioni**
 Portata: Applicazione gestionale di un ristorante
