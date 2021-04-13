@@ -41,6 +41,15 @@ Scenari alternativi:
 # Il tavolo si alza prima del termine del servizio e lo comunica al cameriere.
 ## Se ha già effettuato ordini, il cameriere verifica i relativi stati. Gli eventuali ordini in fase di preparazione sono addebitati sul conto preesistente.
 ## Se non ha effettuato alcun ordine non viene addebitato nulla ed il conto viene chiuso.
+# Il tavolo non è in grado di pagare il conto o il metodo di pagamento viene rifiutato.
+## Il cassiere fornisce la possibilità di cambiare il metodo di pagamento o ritentare.
+### Se il pagamento ha successo, lo scenario è concluso.
+### Se il pagamento è nuovamente rifiutato, il cassiere ripete il punto.
+### Se il tavolo rifiuta di fornire una riparazione, si procede al punto successivo.
+## Il cassiere controlla lo stato di debito dei clienti.
+### Se i clienti non hanno debito, il conto viene addebitato.
+### Se i clienti presentano un debito, essi vengono banditi dal locale.
+
 
 **UC2: Gestione delle prenotazioni**
 Portata: Applicazione gestionale di un ristorante
