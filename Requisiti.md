@@ -3,7 +3,7 @@ Il sistema deve consentire le seguenti operazioni:
 * Gestione degli ordini effettuati dai tavoli.
 * Interazione Sala-Cucina al fine di evitare errori nella preparazione dei piatti.
 * Gestione delle riserve di prodotto.
-* Creazione e pagamento del conto.
+* Creazione e pagamento del conto dopo la chiusura definitiva dell'ordine.
 * Visualizzazione dello stato dei tavoli al fine di registrare le comande in maniera adeguata.
 
 # Requisiti non funzionali:
