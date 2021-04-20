@@ -1,6 +1,6 @@
 Requisiti funzionali:
 * Gestione degli ordini effettuati dai tavoli.
-* Collegamento Sala-Cucina per trasmettere rapidamente le comande ai cuochi.
+* Collegamento Sala-Cucina, per evitare errori nella preparazione dei piatti.
 * Gestione delle riserve di prodotto.
 * Gestione delle vendite, cioè delle chiusure di ordini completati.
 
