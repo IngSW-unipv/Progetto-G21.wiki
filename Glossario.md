@@ -2,3 +2,4 @@
 * Cashier: rappresentazione dell'intero apparato che si occupa dei pagamenti (e dell'accoglienza dei clienti)
 * Waiter: personale che provvede alla raccolta delle ordinazioni e alla consegna delle portate richieste dai tavoli
 * Chef: entità che racchiude gli addetti alla preparazione dei piatti presenti sulle ordinazioni
+* Chief: soggetto che si occupa della stesura del menu e della supervisione delle questioni fiscali
