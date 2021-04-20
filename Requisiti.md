@@ -1,7 +1,7 @@
 # Requisiti Funzionali:
 Il sistema deve consentire le seguenti operazioni:
 * Gestione degli ordini effettuati dai tavoli.
-* Interazione Sala-Cucina, per evitare errori nella preparazione dei piatti.
+* Interazione Sala-Cucina al fine di evitare errori nella preparazione dei piatti.
 * Gestione delle riserve di prodotto.
 * Gestione delle vendite, cioè delle chiusure di ordini completati.
 
