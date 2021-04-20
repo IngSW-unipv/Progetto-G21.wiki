@@ -1,0 +1,1 @@
+L'obiettivo del nostro programma è lo streamlining delle operazioni principali relative alla gestione di un turno di servizio in un ristorante, permettendo ai membri dello staff del locale di comunicare tra di loro e salvare gli ordini dei clienti in maniera veloce ed efficiente, semplificando il processo più sensibile di questo lavoro.
