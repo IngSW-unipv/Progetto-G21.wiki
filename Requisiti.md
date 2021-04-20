@@ -4,7 +4,7 @@ Il sistema deve consentire le seguenti operazioni:
 * Interazione Sala-Cucina al fine di evitare errori nella preparazione dei piatti.
 * Gestione delle riserve di prodotto.
 * Gestione delle vendite, cioè delle chiusure di ordini completati.
-* Visualizzazione dello stato dei tavoli al fine di distribuire in maniera efficiente i clienti nel locale.
+* Visualizzazione dello stato dei tavoli al fine di registrare le comande in maniera adeguata.
 
 # Requisiti non funzionali:
 
