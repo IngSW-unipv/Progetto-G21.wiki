@@ -5,6 +5,7 @@ Il sistema deve consentire le seguenti operazioni:
 * Gestione delle riserve di prodotto.
 * Creazione e pagamento del conto dopo la chiusura definitiva dell'ordine.
 * Visualizzazione dello stato dei tavoli al fine di registrare le comande in maniera adeguata.
+* Creazione di un resoconto delle vendite effettuate.
 
 # Requisiti non funzionali:
 
