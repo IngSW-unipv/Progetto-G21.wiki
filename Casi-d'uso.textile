@@ -5,10 +5,10 @@ Level: user goal
 Primary Actor: Waiter, Chef
 Stakeholders and Interests:
 * Waiter: wants to easily communicate the orders of tables to the kitchen. 
-* Chef: Vuole ricevere la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
-* Cassiere: Vuole chiudere correttamente ciascun conto.
-* Tavolo: Vuole ricevere i piatti ordinati.
-* Capo: Vuole tener traccia in maniera chiara dei conti e verificare che essi vengano chiusi correttamente.
+* Chef: wants to receive the list of orders and communicate to the waiter when dishes are ready. 
+* Cashier: wants to close every bill correctly.
+* Table: wants to receive the ordered dishes.
+* Chief: wants to tener traccia in maniera chiara dei conti e verificare che essi vengano chiusi correttamente.
 * Fisco: Vuole ricevere notifica dei conti chiusi per provvedere ad una corretta tassazione.
 
 Scenario principale di successo:
