@@ -27,17 +27,17 @@ Main Success Scenario:
 # The table pays the bill. 
 # The bill is closed and the amount is communicated to the Revenue Agency; the tax receipt is printed.
 
-Scenari alternativi: 
-# Il cuoco non può realizzare un piatto nella comanda. 
-## Il cuoco interagisce con il software e notifica il problema al cameriere.
-## Il cameriere comunica il problema al tavolo.
-## Il tavolo effettua una nuova ordinazione.   
-# Il tavolo sceglie di modificare la propria ordinazione.
-## Il tavolo chiama il cameriere e chiede di modificare la comanda. 
-## Il cameriere interagisce con il software e notifica la richiesta al cuoco.
-## Il cuoco comunica al cameriere lo stato dei piatti cancellati dalla comanda.
-## Se il piatto non è in fase di preparazione il cameriere comunica al tavolo l'effettuata modifica, altrimenti offre la possibilità di scegliere tra mantenere l'ordinazione originaria ed il modificarla lasciando addebitati i piatti precedentemente ordinati. 
-## Il cameriere comunica aggiorna la comanda in base alla scelta del tavolo.
+Extensions / Alternative Flows: 
+# The chef is not able to cook a dish. 
+## The chef interacts with the software and notifies the problem to the waiter.
+## The waiter communicates the problem to the table.
+## The table makes a new order.   
+# The table wants to modify the order.
+## The table asks for the waiter to communicate the change. 
+## The waiter interacts with the software and notifies the request to the chef.
+## The chef verifies the state of the modified order and commnicates it to the waiter.
+## If the dish is not in preparation the waiter confirms to the table the change made, otherwise he gives the possibility to choose whether to maintain the original order or modify it by maintainig the additional charges.
+## The waiter updates the command according to what the table has chosen. 
 # Il tavolo si alza prima del termine del servizio e lo comunica al cameriere.
 ## Se ha già effettuato ordini, il cameriere verifica i relativi stati. Gli eventuali ordini in fase di preparazione sono addebitati sul conto preesistente.
 ## Se non ha effettuato alcun ordine non viene addebitato nulla ed il conto viene chiuso.
