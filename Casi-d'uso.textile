@@ -1,11 +1,11 @@
 **UC1: Gestione dell'ordinazione al tavolo**
 
-Portata: Applicazione gestionale di un ristorante
-Livello: Obiettivo utente
-Attore primario: Cameriere, Cuoco
-Stakeholders e interessi:
-* Cameriere: Vuole comunicare facilmente alla cucina le ordinazioni effettuate dai tavoli.
-* Cuoco: Vuole ricevere la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
+Scope: management software application af a restaurant
+Level: user goal
+Primary Actor: Waiter, Chef
+Stakeholders and Interests:
+* Waiter: wants to easily communicate the orders of tables to the kitchen. 
+* Chef: Vuole ricevere la lista di ordini dei vari tavoli e comunicare al cameriere quando i piatti sono pronti.
 * Cassiere: Vuole chiudere correttamente ciascun conto.
 * Tavolo: Vuole ricevere i piatti ordinati.
 * Capo: Vuole tener traccia in maniera chiara dei conti e verificare che essi vengano chiusi correttamente.
