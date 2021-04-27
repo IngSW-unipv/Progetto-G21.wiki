@@ -9,9 +9,9 @@ Stakeholders and Interests:
 * Cashier: wants to close every bill correctly.
 * Table: wants to receive the ordered dishes.
 * Chief: wants to keep track of every bill clearly.
-* Fisco: Vuole ricevere notifica dei conti chiusi per provvedere ad una corretta tassazione.
+* Revenue Agency: wants to receive notification of every paid bill to provide for a correct taxation.
 
-Scenario principale di successo:
+Main Success Scenario:
 # Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare.
 # All'arrivo del cameriere il tavolo comunica i piatti desiderati.
 # Il cameriere, interagendo con il software, comunica la comanda al cuoco.
