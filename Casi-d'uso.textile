@@ -18,10 +18,14 @@ Main Success Scenario:
 # The chef prepares the ordered dishes.
 # After the command has been completely realized the chef informs the waiter through the software.
 # The waiter receives the notify and takes the dishes from the kitchen.
-# The waiter delivers the dishes to the table, closes the order and notifies it to the software.
-# Terminata la consumazione, il tavolo richiama il cameriere dopo aver deciso se ordinare ancora o chiedere il conto:
-## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8.
-## Se il tavolo chiede il conto, si passa al punto 9.
+# The waiter delivers the dishes to the table and notifies the update to the software.
+# When the members of the table have finished to consume the first ordered dishes the waiter is recalled and the 
+table can choose between two possibilities: 
+
+chiuso l'ordine e preparare il conto: un cliente puo decidere se ornidare ancora  om meno in tal caso vien inoltrata la richeista componete del avolo
+se nesun cliente del tavolo vuole ordinare , tavolppuo richiedere la chiusura del conto, mentre cliente puo solo ordinare 
+## If at least a member of the table decides to order again there is a repetition of points 2 - 8.
+## If no member wants to make a new order the table can ask  Se il tavolo chiede il conto, si passa al punto 9.
 # Il tavolo si reca alla cassa e comunica il suo identificativo al cassiere.
 # Il cassiere accede al conto relativo al tavolo e fornisce un preconto.
 # Il tavolo paga il conto. 
