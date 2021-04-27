@@ -38,9 +38,10 @@ Extensions / Alternative Flows:
 ## The chef verifies the state of the modified order and commnicates it to the waiter.
 ## If the dish is not in preparation the waiter confirms to the table the change made, otherwise he gives the possibility to choose whether to maintain the original order or modify it by maintainig the additional charges.
 ## The waiter updates the command according to what the table has chosen. 
-# Il tavolo si alza prima del termine del servizio e lo comunica al cameriere.
-## Se ha già effettuato ordini, il cameriere verifica i relativi stati. Gli eventuali ordini in fase di preparazione sono addebitati sul conto preesistente.
-## Se non ha effettuato alcun ordine non viene addebitato nulla ed il conto viene chiuso.
+# The table wants to leave before the end of the service.
+## The table communicates its decision to the waiter.
+### If the table has already ordered something the waiter verifies its states. The potential orders in preparation are charged on the preexisting order.
+### If the table has not made any order the bill is closed with no additional charges.
 # Il tavolo non è in grado di pagare il conto o il metodo di pagamento viene rifiutato.
 ## Il cassiere fornisce la possibilità di cambiare il metodo di pagamento o ritentare.
 ### Se il pagamento ha successo, lo scenario è concluso.
