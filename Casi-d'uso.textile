@@ -12,13 +12,13 @@ Stakeholders and Interests:
 * Revenue Agency: wants to receive notification of every paid bill to provide for a correct taxation.
 
 Main Success Scenario:
-# Il tavolo al completo chiede e attende l'arrivo del cameriere per ordinare.
-# All'arrivo del cameriere il tavolo comunica i piatti desiderati.
-# Il cameriere, interagendo con il software, comunica la comanda al cuoco.
-# Il cuoco prepara le pietanze ordinate, proseguendo nella comanda mano a mano che i piatti sono pronti.
-# Completata la comanda, lo notifica al cameriere tramite il software.
-# Il cameriere riceve la chiamata e si reca in cucina per prelevare i piatti.
-# Il cameriere consegna i piatti al tavolo, chiude l'ordine e lo notifica al software.
+# The full table asks for a waiter and waits his arrival to order.
+# Upon arrival of the waiter the table communicates the dishes.
+# The waiter communicates the command to the chef through the interaction with software.
+# The chef prepares the ordered dishes.
+# After the command has been completely realized the chef informs the waiter through the software.
+# The waiter receives the notify and takes the dishes from the kitchen.
+# The waiter delivers the dishes to the table, closes the order and notifies it to the software.
 # Terminata la consumazione, il tavolo richiama il cameriere dopo aver deciso se ordinare ancora o chiedere il conto:
 ## Se il tavolo ordina nuovamente, si ripetono i punti da 2 a 8.
 ## Se il tavolo chiede il conto, si passa al punto 9.
