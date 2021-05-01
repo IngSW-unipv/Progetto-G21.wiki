@@ -53,15 +53,18 @@ Extensions / Alternative Flows:
 
 
 **UC2: Gestione delle prenotazioni**
-Portata: Applicazione gestionale di un ristorante
-Livello: Obiettivo utente
-Attore primario: Cassiere
-Stakeholders e interessi:
-* Cassiere: Vuole chiudere correttamente ciascun conto.
-* Capo: Vuole massimizzare i profitti dato il numero di coperti.
-* Clienti: Vogliono prenotare un tavolo adatto al gruppo di cui fanno parte.
 
-Un cliente contatta il locale per prenotare il tavolo. Il cassiere accede al software e verifica la disponibilità del locale in base all'orario scelto e alla tipologia di tavolo da riservare, infine comunica l'esito al cliente.  
+Scope: management software application af a restaurant
+Level: user goal
+Primary Actor: Cashier
+Stakeholders and Interests:
+* Cashier: wants to correctly close every bill.
+* Chief: wants to maximize profits, given the covers' number.
+* Customers: want to reserve a suitable table for the group to which they belong.
+
+A customer contats the cashier to reserve the table. The cashier logs in to the software and checks restaurant's availability,
+depending on the chosen time of day and the type of table. Finally he communicates the result to the customer.
+
 
 **UC3: Gestione dell'accesso al locale**
 I clienti si recano alla cassa. Il cassiere verifica l'eventuale prenotazione. Se questa è presente i clienti sono accompagnati al tavolo, altrimenti il cassiere verifica la disponibilità in base ai tavoli momentaneamente liberi e alle prenotazioni precedentemente accordate. Il cassiere comunica ai clienti l'esito della ricerca. 
