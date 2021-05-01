@@ -44,12 +44,12 @@ Extensions / Alternative Flows:
 ### If the table has not made any order the bill is closed with no additional charges.
 # The table can't pay the bill or the method of payment is rejected.
 ## The cashier gives the opportunity to change the method of payment.
-### If the payment succeeds, the extension is concluded.
-### If the payment is rejected again, step 1 is repeated.
-### Se il tavolo rifiuta di fornire una riparazione, si procede al punto successivo.
-## Il cassiere controlla lo stato di debito dei clienti.
-### Se i clienti non hanno debito, il conto viene addebitato.
-### Se i clienti presentano un debito, essi vengono banditi dal locale.
+### If the payment succeeds the extension is concluded.
+### If the payment is rejected again step 1 is repeated.
+### If the table refuses to find a solution step 2 is made.
+## The cashier checks if the customers have debts.
+### If the customers have no debts the bill is charged.
+### It the customers have debts they are expelled from the restaurant. 
 
 
 **UC2: Gestione delle prenotazioni**
