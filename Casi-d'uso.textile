@@ -1,4 +1,4 @@
-**UC1: Gestione dell'ordinazione al tavolo**
+**UC1: Table ordering management**
 
 Scope: management software application af a restaurant
 Level: user goal
@@ -52,7 +52,7 @@ Extensions / Alternative Flows:
 ### It the customers have debts they are expelled from the restaurant. 
 
 
-**UC2: Gestione delle prenotazioni**
+**UC2: Reservation management**
 
 Scope: management software application af a restaurant
 Level: user goal
@@ -65,5 +65,5 @@ Stakeholders and Interests:
 A customer contats the cashier to reserve the table. The cashier logs in to the software and checks restaurant's availability, depending on the chosen time of day and the type of table. Finally he communicates the result to the customer.
 
 
-**UC3: Gestione dell'accesso al locale**
+**UC3: Access management**
 Customers go to the cashier's desk. The cashier looks for the eventual reservation. If he finds it customers are accompanied to the table, otherwise the cashier checks availability according to the momentarily free tables and the previously agreed reservations. The cashier communicates to customers the result of his search. 
