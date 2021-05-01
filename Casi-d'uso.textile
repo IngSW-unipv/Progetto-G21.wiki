@@ -62,8 +62,7 @@ Stakeholders and Interests:
 * Chief: wants to maximize profits, given the covers' number.
 * Customers: want to reserve a suitable table for the group to which they belong.
 
-A customer contats the cashier to reserve the table. The cashier logs in to the software and checks restaurant's availability,
-depending on the chosen time of day and the type of table. Finally he communicates the result to the customer.
+A customer contats the cashier to reserve the table. The cashier logs in to the software and checks restaurant's availability, depending on the chosen time of day and the type of table. Finally he communicates the result to the customer.
 
 
 **UC3: Gestione dell'accesso al locale**
