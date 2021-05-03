@@ -1,2 +1,3 @@
-Obiettivo del programma è lo streamlining delle principali operazioni svolte durante un turno di servizio in un ristorante. 
-Il software garantisce una comunicazione veloce ed efficiente tra le differenti figure del locale: permette la generazione degli ordini da parte dei camerieri, il relativo invio alla cucina, la gestione di inventario e menù da parte di cucina e responsabili ed infine la generazione di un conto da parte della cassa.  
+The efficient management of orders, accounts and resources of a restaurant is a key aspect in the catering industry. <br /> 
+Having a good support software allows the crew to greatly improve working conditions and speed up order execution during rush hours. <br />
+Our effort is to provide a simple program that realizes a fast communication between the brigade's members, allowing waiters to create orders, chefs to easily access the storage, cashiers to manage payments and chief to simply oversee the entire business. 
