@@ -67,7 +67,7 @@ Un cliente contatta il locale per prenotare il tavolo. Il cassiere accede al sof
 **UC3: Gestione dell’accesso al locale**
 I clienti si recano alla cassa. Il cassiere verifica l’eventuale prenotazione. Se questa è presente i clienti sono accompagnati al tavolo, altrimenti il cassiere verifica la disponibilità in base ai tavoli momentaneamente liberi e alle prenotazioni precedentemente accordate. Il cassiere comunica ai clienti l’esito della ricerca.
 
----------------------------------------------------------------------------------------------------------------------------------------------------------
+***
 
 **UC1: Table ordering management**
 Scope: management software application of a restaurant
