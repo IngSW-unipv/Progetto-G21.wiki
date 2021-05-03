@@ -1,1 +1,1 @@
-[[images/classi.png]] 
+[[images/classi_1.1.png]] 
