@@ -1,13 +1,27 @@
-* Table: insieme di clienti associati ad un medesimo tavolo (che richiedono un'ordinazione specifica)
-* Cashier: rappresentazione dell'intero apparato che si occupa dei pagamenti (e dell'accoglienza dei clienti)
-* Waiter: personale che provvede alla raccolta delle ordinazioni e alla consegna delle portate richieste dai tavoli
-* Chef: entità che racchiude gli addetti alla preparazione dei piatti presenti sulle ordinazioni
-* Chief: soggetto che si occupa della stesura del menu e della supervisione delle questioni fiscali
-* Customer: colui che gode dei servizi forniti dal ristorante
+* Table: insieme di clienti seduti allo stesso tavolo
+* Cashier: membro dello staff che si occupa dei pagamenti
+* Waiter: membro dello staff che svolge la raccolta delle ordinazioni e la consegna delle portate
+* Chef: membro dello staff che si occupa della preparazione dei piatti ordinati 
+* Chief: manager del locale, si occupa di rifornire l'inventario
+* Customer: cliente che accede al locale, membro di un tavolo
 * Menu: elenco di pietanze e bibite ordinabili dal tavolo
-* Storage: locale adibito al deposito dei prodotti 
-* Order: richiesta scritta od orale di un piatto o bevanda da parte di un cliente
-* Bill: documento valido a fini fiscali, emesso dal registratore di cassa, contenente, oltre all’esatto corrispettivo di spesa, il numero di matricola del registratore di cassa, la partita IVA e l’indirizzo dell’emittente, il numero progressivo e la data d’emissione
+* Storage: locale adibito al deposito degli ingredienti
+* Order: ordine di un piatto o bevanda da parte di un cliente
+* Bill: importo da corrispondere al locale in seguito al servizio
 * Cash Register: macchina che serve per registrare, controllare e conteggiare gli importi delle vendite 
-* Revenue Agency: ente pubblico che opera nell'ambito della riscossione dei tributi e della vigilanza sulla corretta applicazione della legislazione tributaria
+* Revenue Agency: ente pubblico che opera nell'ambito della riscossione dei tributi
 
+***
+
+* Table: set of clients sitting at the same table
+* Cashier: staff member who handles payments
+* Waiter: staff member who carries out collection and delivery of orders
+* Chef: staff member in charge of the preparation of the ordered dishes 
+* Chief: manager of the restaurant, takes care of restock the inventory
+* Customer: customer who accesses the restaurant, member of a table
+* Menu: list of dishes and drinks that can be ordered from a table
+* Storage: room used to store ingredients
+* Order: dish or drink ordered by a customer
+* Bill: amount to be paid to the the restaurant after the meal
+* Cash Register: machine used to record, check and count sales amounts 
+* Revenue Agency: public authority that operates in the field of tax collection
