@@ -1,1 +1,1 @@
-![Model-Diagram](https://github.com/IngSW-unipv/Progetto-G21/blob/main/Files/img/Class%20Diagram.jpg)
+![Model-Diagram](https://github.com/IngSW-unipv/Progetto-G21/blob/main/Files/img/DomainModel.jpg)
