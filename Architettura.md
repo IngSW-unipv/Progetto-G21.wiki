@@ -3,4 +3,4 @@ Il Server è situato nel terminale in sala, il client in quello in cucina. In ta
 ***
 
 The project is structured as a distributed system according to the Client-Server architecture. <br />
-The Server is located in the waiter's terminal, the client in the chef's terminal. In this sense, the two components are to be considered completely separate except for communication via the network, operated by sending simple messages via socket.
+The Server is located in the waiter's terminal, the client in the chef's terminal. In this sense, the two components have to be considered completely separate except for communication via the network, operated by sending simple messages via socket.
